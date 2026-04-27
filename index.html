@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Exotic fruits</title>
+    <link rel="stylesheet" href="styles/slick.css">
+    <link rel="stylesheet" href="styles/slick-theme.css">
+    <link rel="stylesheet" href="styles/jquery-ui.min.css">
+    <link rel="stylesheet" href="styles/animate.min.css">
+    <link rel="stylesheet" href="styles/hover-min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/adaptive.css">
+</head>
+<body>
+
+
+<section class="main-section">
+    <div class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#"><img src="images/logo.png" alt="logo"></a>
+            </div>
+            <div class="burger" id="burger">
+                <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        xmlns:xlink="http://www.w3.org/1999/xlink"
+                        width="40px" height="22px">
+                    <path fill-rule="evenodd" fill="rgb(13, 26, 7)"
+                          d="M0.000,-0.000 L39.1000,-0.000 L39.1000,2.000 L0.000,2.000 L0.000,-0.000 Z"/>
+                    <path fill-rule="evenodd" fill="rgb(13, 26, 7)"
+                          d="M0.000,10.000 L39.1000,10.000 L39.1000,12.000 L0.000,12.000 L0.000,10.000 Z"/>
+                    <path fill-rule="evenodd" fill="rgb(13, 26, 7)"
+                          d="M0.000,19.1000 L39.1000,19.1000 L39.1000,21.1000 L0.000,21.1000 L0.000,19.1000 Z"/>
+                </svg>
+            </div>
+            <nav class="menu" id="menu">
+                <div class="close">
+                    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+                         xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                         viewBox="0 0 492 492" style="enable-background:new 0 0 492 492;" xml:space="preserve">
+                        <g>
+	                        <g>
+		                        <path d="M300.188,246L484.14,62.04c5.06-5.064,7.852-11.82,7.86-19.024c0-7.208-2.792-13.972-7.86-19.028L468.02,7.872
+			                    c-5.068-5.076-11.824-7.856-19.036-7.856c-7.2,0-13.956,2.78-19.024,7.856L246.008,191.82L62.048,7.872
+			                    c-5.06-5.076-11.82-7.856-19.028-7.856c-7.2,0-13.96,2.78-19.02,7.856L7.872,23.988c-10.496,10.496-10.496,27.568,0,38.052
+			                    L191.828,246L7.872,429.952c-5.064,5.072-7.852,11.828-7.852,19.032c0,7.204,2.788,13.96,7.852,19.028l16.124,16.116
+			                    c5.06,5.072,11.824,7.856,19.02,7.856c7.208,0,13.968-2.784,19.028-7.856l183.96-183.952l183.952,183.952
+			                    c5.068,5.072,11.824,7.856,19.024,7.856h0.008c7.204,0,13.96-2.784,19.028-7.856l16.12-16.116
+			                    c5.06-5.064,7.852-11.824,7.852-19.028c0-7.204-2.792-13.96-7.852-19.028L300.188,246z"/>
+	                        </g>
+                        </g>
+                </svg>
+                </div>
+                <ul class="menu-list">
+                    <li class="menu-item hvr-grow">
+                        <a href="#product-of-the-day-section">Товар дня</a>
+                    </li>
+                    <li class="menu-item hvr-grow">
+                        <a href="#why-we-section">Почему мы</a>
+                    </li>
+                    <li class="menu-item hvr-grow">
+                        <a href="#our-fruits-section">Наши фрукты</a>
+                    </li>
+                    <li class="menu-item hvr-grow">
+                        <a href="#how-to-order-section">Как заказать</a>
+                    </li>
+                    <li class="menu-item hvr-grow">
+                        <a href="#reviews-section">Отзывы</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <!--    <img src="images/yellow_main_bg.png" alt="Желтый фон" class="yellow-main-bg" loading="lazy">-->
+    </div>
+    <div class="main">
+        <div class="container">
+            <h1 class="hidden-title wow animate__fadeInUp">Только свежие
+                экзотические фрукты
+                в нашем магазине</h1>
+            <div class="main-info">
+                <div class="main-text">
+                    <h1 class="title wow animate__fadeInLeft">Только свежие
+                        экзотические фрукты
+                        в нашем магазине</h1>
+                    <div class="main-mini-text wow animate__fadeInLeft">
+                        Вкусные и необычные фрукты, которые
+                        вы не найдете в магазине!
+                    </div>
+                    <div class="main-action">
+                        <button class="button hvr-pulse" id="viewFruitsButton">Посмотреть фрукты</button>
+                    </div>
+                </div>
+                <div class="main-image wow animate__fadeInRight">
+                    <img src="images/main_image.png" alt="Главное изображение">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="about">
+    <div class="container">
+        <h2 class="h2-title hidden">О нас</h2>
+        <div class="about-info">
+            <div class="about-image wow  wow animate__fadeInDownBig">
+                <img src="images/about.png" alt="О нас" loading="lazy">
+            </div>
+            <div class="description wow animate__fadeInRightBig">
+                <h2 class="h2-title about-title">О нас</h2>
+                <div class="about-description">
+                    Наш магазин поможет вам почувствовать вкус местных фруктов из различных уголков нашей планеты.
+                    Благодаря <span>5 летнему опыту работы на рынке,</span> мы отлично наладили поставки самых лучших
+                    фруктов из
+                    самых далеких стран.
+                </div>
+                <div class="about-description">
+                    Поэтому вы сможете насладиться ими через совсем небольшое время после оформления заказа. Также все
+                    фрукты проходят <span>ручной отбор,</span> поэтому на своем столе вы увидите только качественные и
+                    свежие
+                    продукты.
+                </div>
+            </div>
+        </div>
+    </div>
+    <img src="images/palm_about.png" alt="palm about" class="palm-about">
+</section>
+<section class="product" id="product-of-the-day-section">
+    <div class="container">
+        <div class="product-of-the-day">
+            <h2 class="h2-title">Товар дня</h2>
+            <div class="product-content">
+                <div class="thumbnail-slider">
+                    <button class="slider-arrow up" onclick="scrollThumbnails(-1)">
+                        <img src="images/prev.png" alt="arrow" loading="lazy">
+                    </button>
+                    <div class="thumbnails-wrapper">
+                        <div class="thumbnails">
+                            <img src="images/mango1.png" alt="Манго миниатюра 1" class="thumbnail active"
+                                 data-full-image="images/mango1_2x.png" loading="lazy">
+                            <img src="images/mango2.png" alt="Манго миниатюра 2" class="thumbnail"
+                                 data-full-image="images/mango2_2x.png" loading="lazy">
+                            <img src="images/mango3.png" alt="Манго миниатюра 3" class="thumbnail"
+                                 data-full-image="images/mango3_2x.png" loading="lazy">
+                            <img src="images/mango_active.png" alt="Манго миниатюра 4" class="thumbnail"
+                                 data-full-image="images/mango_active.png" loading="lazy">
+                            <img src="images/mango1.png" alt="Манго миниатюра 5" class="thumbnail"
+                                 data-full-image="images/mango1_2x.png" loading="lazy">
+                        </div>
+                    </div>
+                    <button class="slider-arrow down" onclick="scrollThumbnails(1)">
+                        <img src="images/next.png" alt="arrow" loading="lazy">
+                    </button>
+                </div>
+                <div class="main-product-image">
+                    <img id="mainImage" src="images/mango_active.png" alt="Основное изображение манго" loading="lazy">
+                    <div class="discount-badge">-20%</div>
+                    <img src="images/discount_bg.png" alt="discount_bg" class="discount-bg" loading="lazy">
+                </div>
+                <div class="timer">
+                    <p>До конца акции осталось:</p>
+                    <div class="time-item">
+                        <span class="value" id="timer-hours">26</span>
+                        <span class="label">часов</span>
+                    </div>
+                    <div class="time-item">
+                        <span class="value" id="timer-minutes">55</span>
+                        <span class="label">минут</span>
+                    </div>
+                    <div class="time-item">
+                        <span class="value" id="timer-seconds">30</span>
+                        <span class="label">секунд</span>
+                    </div>
+                </div>
+                <div class="product-details">
+                    <div class="product-info">
+                        <h2 id="product-title-day">Манго</h2>
+                        <p class="product-info-text">Предлагаем попробовать спелый и сочный манго по супер цене прямо из
+                            солнечного и далекого Вьетнама.</p>
+                        <div class="price">
+                            Цена, кг:<span class="current-price">65 руб.</span> <span class="old-price">78 руб.</span>
+                        </div>
+                        <button class="button order-product-button wow animate__pulse hvr-pulse"
+                                data-product-name="Манго">Заказать
+                        </button>
+                        <p class="purchased-count"><span><img src="images/mango_span.png" alt="mango span"
+                                                              loading="lazy"></span>
+                            Сегодня этот манго купили уже <span>25 раз!</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="why-we" id="why-we-section">
+    <div class="container">
+        <div class="why-info">
+            <h2 class="h2-title">Почему мы</h2>
+            <div class="why-items">
+                <div class="why-item wow animate__backInLeft">
+                    <div class="why-icon-wrapper"><img src="images/why_bg.png" alt="why bg" class="why-bg"
+                                                       loading="lazy">
+                        <img src="images/like.png" alt="like" class="why-pic" loading="lazy">
+                    </div>
+                    <div class="why-text">
+                        За 5 лет работы на рынке мы не получили ни одного негативного отзыва от наших клиентов
+                    </div>
+                </div>
+                <div class="why-item wow animate__backInDown">
+                    <div class="why-icon-wrapper">
+                        <img src="images/why_bg.png" alt="why bg" class="why-bg" loading="lazy">
+                        <img src="images/certificate.png" alt="certificate" class="why-pic" loading="lazy">
+                    </div>
+                    <div class="why-text">
+                        На все позиции есть сертификат, подтверждающий свежесть и безопасность закупаемых фруктов
+                    </div>
+                </div>
+                <div class="why-item wow animate__backInRight">
+                    <div class="why-icon-wrapper">
+                        <img src="images/why_bg.png" alt="why bg" class="why-bg" loading="lazy">
+                        <img src="images/dragon_fruit.png" alt="dragon fruit" class="why-pic" loading="lazy">
+                    </div>
+                    <div class="why-text">
+                        Работаем с поставщиками из самых далеких стран, поэтому редкие фрукты вы сможете попробовать
+                        только у нас
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="our-fruits" id="our-fruits-section">
+    <div class="container">
+        <div class="our-fruits-info">
+            <h2 class="h2-title">Наши фрукты</h2>
+            <div class="categories">
+                <button class="category-btn active" data-category="all">Все</button>
+                <button class="category-btn" data-category="rare">Самые редкие</button>
+                <button class="category-btn" data-category="sale">Акции</button>
+                <button class="category-btn" data-category="new">Новинки</button>
+            </div>
+            <div class="fruits">
+                <div class="fruits-item" data-category="all new">
+                    <div class="fruits-image">
+                        <img src="images/mango.png" alt="манго" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Манго, Тайланд</div>
+                    <div class="fruits-price">45 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Манго, Тайланд">Заказать</button>
+                </div>
+                <div class="fruits-item" data-category="all sale">
+                    <div class="fruits-image">
+                        <img src="images/passion_fruit.png" alt="Маракуйя" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Маракуйя, Вьетнам</div>
+                    <div class="fruits-price">50 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Маракуйя, Вьетнам">Заказать
+                    </button>
+                </div>
+                <div class="fruits-item" data-category="all rare">
+                    <div class="fruits-image">
+                        <img src="images/coconut.png" alt="Кокос" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Кокос, ЮАР</div>
+                    <div class="fruits-price">37 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Кокос, ЮАР">Заказать</button>
+                </div>
+                <div class="fruits-item" data-category="all rare">
+                    <div class="fruits-image">
+                        <img src="images/pitahaya.png" alt="Питахайя" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Питахайя, Тайланд</div>
+                    <div class="fruits-price">63 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Питахайя, Тайланд">Заказать
+                    </button>
+                </div>
+                <div class="fruits-item" data-category="all new">
+                    <div class="fruits-image">
+                        <img src="images/pineapple.png" alt="Ананас" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Ананас, Тайланд</div>
+                    <div class="fruits-price">48 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Ананас, Тайланд">Заказать
+                    </button>
+                </div>
+                <div class="fruits-item" data-category="all rare">
+                    <div class="fruits-image">
+                        <img src="images/papaya.png" alt="Папайя" loading="lazy">
+                    </div>
+                    <div class="fruits-name">Папайя, Бразилия</div>
+                    <div class="fruits-price">57 руб./кг</div>
+                    <button class="button btn order-product-button" data-product-name="Папайя, Бразилия">Заказать
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img src="images/palm_fruits.png" alt="palm fruits" class="palm-fruits">
+</section>
+<section class="how-to-order" id="how-to-order-section">
+    <div class="container">
+        <h2 class="h2-title">Как заказать</h2>
+        <div class="how-to-order-content  wow animate__fadeInDown">
+            <img src="images/line.png" alt="Процесс заказа" class="how-to-order-line">
+            <div class="how-order">
+                <img src="images/how_order_767.png" alt="Процесс заказа" class="how-order-1">
+                <img src="images/how_order_700.png" alt="Процесс заказа" class="how-order-2">
+            </div>
+
+            <div class="point point-1">
+                <div class="point-text">Оформляете заказ на сайте</div>
+                <div class="number">1</div>
+            </div>
+
+            <div class="point point-2">
+                <div class="number">2</div>
+                <div class="point-text">Наши операторы свяжутся с вами для подтверждения заказа</div>
+            </div>
+
+            <div class="point point-3">
+                <div class="point-text">Мы собираем ваш заказ и отправляем его курьеру</div>
+                <div class="number">3</div>
+            </div>
+
+            <div class="point point-4">
+                <div class="number">4</div>
+                <div class="point-text">Курьер привозит заказ и вы его оплачиваете при получении</div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="reviews" id="reviews-section">
+    <div class="container">
+        <h2 class="h2-title">Отзывы</h2>
+        <div class="reviews-slider">
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/anastasia.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Анастасия
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Не первый раз делаю заказ в этом магазине, всегда остаюсь довольна качеством редких фруктов,
+                        которые реально не встретишь в магазине.
+                    </div>
+                </div>
+            </div>
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/alex.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Александр
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Отличный магазин, дети всегда радуются, когда приходит курьер с большим пакетом :) Спасибо
+                        магазину
+                        за вкусные и полезные фрукты!
+                    </div>
+                </div>
+            </div>
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/anastasia.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Ольга
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Доставка быстрая, фрукты приехали в идеальном состоянии. Спасибо!
+                    </div>
+                </div>
+            </div>
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/alex.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Павел
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Очень довольна сервисом и качеством фруктов. Всегда свежие и вкусные! Буду заказывать еще.
+                    </div>
+                </div>
+            </div>
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/anastasia.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Амелия
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Редкие фрукты, которые нигде не найти! Очень рада, что нашла этот магазин.
+                    </div>
+                </div>
+            </div>
+            <div class="slider-item">
+                <div class="reviews-item">
+                    <div class="slider-name">
+                        <div class="slider-user-photo">
+                            <img src="images/alex.png" alt="Фото пользователя">
+                        </div>
+                        <div class="slider-user-name">
+                            Эмиль
+                        </div>
+                    </div>
+                    <div class="slider-text">
+                        Фрукты отличного качества, очень свежие. Рекомендую всем!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="questions">
+    <div class="container">
+        <h2 class="h2-title">Часто задаваемые вопросы</h2>
+        <div class="accordion" id="accordion">
+            <h3 class="accordion-question">Сколько ждать доставку заказа после оформления?</h3>
+            <div>
+                <p class="accordion-answer">
+                    В случае наличия всех товаров из вашего заказа, он будет доставлен в течении
+                    2 часов.
+                </p>
+            </div>
+            <h3 class="accordion-question">Из каких стран доставляются фрукты?</h3>
+            <div>
+                <p class="accordion-answer">
+                    Наши фрукты доставляются из самых экзотических уголков мира, включая Таиланд, Вьетнам, Колумбию,
+                    Эквадор и другие страны с идеальным климатом для выращивания редких и вкусных плодов. Мы тщательно
+                    отбираем поставщиков, чтобы гарантировать свежесть и высочайшее качество.
+                </p>
+            </div>
+            <h3 class="accordion-question">Можно ли вернуть заказ, если качество мне не понравилось?</h3>
+            <div>
+                <p class="accordion-answer">
+                    Мы очень ценим качество нашей продукции и стремимся к полному удовлетворению клиентов. Если по
+                    каким-либо причинам качество заказанных фруктов вас не устроило, пожалуйста, свяжитесь с нашей
+                    службой поддержки в течение 24 часов с момента получения. Мы обязательно рассмотрим вашу ситуацию и
+                    предложим замену или возврат средств.
+                </p>
+            </div>
+            <h3 class="accordion-question">Сколько стоит доставка?</h3>
+            <div>
+                <p class="accordion-answer">
+                    Стоимость доставки зависит от вашего местоположения и суммы заказа. Для заказов на сумму от 5000
+                    рублей доставка по городу осуществляется бесплатно. Для заказов на меньшую сумму или в отдаленные
+                    районы стоимость доставки будет рассчитана индивидуально при оформлении заказа.
+                </p>
+            </div>
+        </div>
+    </div>
+    <img src="images/palm_answers.png" alt="palm answers" class="palm-answers">
+</section>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-info">
+            <div class="logo-social">
+                <div class="logo">
+                    <a href="#"><img src="images/footer_logo.png" alt="logo"></a>
+                </div>
+                <div class="social">
+                    <a href="#"><img src="images/facebook-logo.png" alt="facebook"></a>
+                    <a href="#"><img src="images/instagram.png" alt="instagram"></a>
+                    <a href="#"><img src="images/vk.png" alt="vk"></a>
+                </div>
+            </div>
+            <div class="rights">Все права защищены, <span>2020</span></div>
+        </div>
+    </div>
+    <!--    <img src="images/footer_bg.png" alt="footer bg" class="footer-bg">-->
+</footer>
+<div class="to-up hvr-grow">
+    <a href="#header">
+        <img src="images/up.png" alt="Кнопка наверх" class="to-up-arrow">
+    </a>
+</div>
+<div class="popup-overlay" id="orderPopup">
+    <div class="popup-content">
+        <button class="popup-close" id="closeOrderPopup">&times;</button>
+        <div class="order-form">
+            <h2 class="order-text">Заказать звонок</h2>
+            <p class="order-description">Ваш выбор</p>
+            <div class="input-wrapper">
+                <input type="text" class="base-input order-base-input" id="order-item" readonly>
+                <div class="error-input">Введите что вы хотите заказать</div>
+            </div>
+            <p class="order-description">Заполните данные для заказа</p>
+            <div class="input-wrapper">
+                <input type="text" class="base-input order-base-input" id="user-name" placeholder="Ваше имя">
+                <div class="error-input">Введите ваше имя</div>
+            </div>
+            <div class="input-wrapper">
+                <input type="text" class="base-input order-base-input" id="user-phone" placeholder="+7 (XXX) XXX-XX-XX">
+                <div class="error-input">Введите ваш телефон</div>
+            </div>
+            <button class="button order-btn" id="submit-order">Отправить заявку</button>
+        </div>
+        <div class="thank-you-message" style="display: none;">
+            <h3>Спасибо, мы свяжемся с вами в ближайшее время!</h3>
+        </div>
+    </div>
+</div>
+
+<script src="scripts/jquery-3.7.1.min.js"></script>
+<script src="scripts/jquery-ui.min.js"></script>
+<script src="scripts/jquery.inputmask.min.js"></script>
+<script src="scripts/slick.min.js"></script>
+<script src="scripts/wow.min.js"></script>
+<script src="scripts/script.js"></script>
+</body>
+</html>
